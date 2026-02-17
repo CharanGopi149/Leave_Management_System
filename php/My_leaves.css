@@ -1,0 +1,122 @@
+/* ===== General Page Style ===== */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* ===== Heading ===== */
+h3 {
+    text-align: center;
+    color: #2a5298;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* ===== Table Styling ===== */
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #2a5298;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #eef2ff;
+    transition: background 0.3s ease;
+}
+
+/* ===== No Data Message ===== */
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+}
+
+/* ===== Home Button ===== */
+button {
+    display: block;
+    margin: 30px auto;
+    padding: 10px 20px;
+    background-color: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #1e3c72;
+}
+
+a {
+    text-decoration: none;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.approve-btn {
+    padding: 6px 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.approve-btn:hover {
+    background: darkgreen;
+}
+
+h3 {
+    text-align: center;
+}

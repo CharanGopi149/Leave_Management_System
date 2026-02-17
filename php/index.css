@@ -1,0 +1,306 @@
+/* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  width: 240px;
+  background: #1d3557;
+  color: white;
+  position: fixed;
+  height: 100%;
+  padding-top: 20px;
+  transition: transform 0.3s ease;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  padding-left: 0;
+}
+
+.menu li {
+  padding: 15px 20px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.menu li:hover,
+.menu li.active {
+  background: #457b9d;
+  border-left: 5px solid #f1faee;
+}
+
+/* ---------- Content Area ---------- */
+.content-area {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  transition: margin-left 0.3s ease;
+}
+
+.content-area.shifted {
+  margin-left: 0;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: white;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h2 {
+  color: #1d3557;
+}
+
+.search-box input {
+  padding: 7px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.notification, .settings {
+  font-size: 22px;
+}
+
+.badge {
+  background: red;
+  padding: 2px 6px;
+  border-radius: 50%;
+  color: white;
+  font-size: 12px;
+}
+
+.login-btn {
+  padding: 7px 15px;
+  background: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.user-info strong {
+  font-size: 17px;
+}
+
+/* ---------- Toggle Sidebar Button (Mobile) ---------- */
+.toggle-btn {
+  display: none;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  background: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ---------- Main Section ---------- */
+.main {
+  padding: 30px;
+}
+
+.leave-button button {
+  background: #1d3557;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.leave-button button:hover {
+  background: #457b9d;
+}
+
+/* ---------- Leave Boxes ---------- */
+.leaves-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.leaves-container div {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.leaves-container p {
+  font-size: 16px;
+}
+
+.leaves-container pre {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1d3557;
+}
+
+/* ---------- Cards (Recent Leaves + Department Status) ---------- */
+.dashboard-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.card {
+  width: 48%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-bottom: 5px;
+  color: #1d3557;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.loading {
+  color: #457b9d;
+}
+.content-area {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1;
+}
+/* ================= WORKFLOW SECTION ================= */
+
+.workflow-card {
+    margin-top: 40px;
+    background: linear-gradient(135deg, #ffffff, #f4f6f9);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.workflow-card:hover {
+    transform: translateY(-5px);
+}
+
+.workflow-card h2 {
+    margin-bottom: 30px;
+    color: #1d3557;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Steps Container */
+.workflow-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Step Box */
+.step {
+    background: #1d3557;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(29, 53, 87, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Hover Effect */
+.step:hover {
+    background: #457b9d;
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(69, 123, 157, 0.5);
+}
+
+/* Arrow Styling */
+.arrow {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d3557;
+    animation: arrowMove 1.5s infinite alternate;
+}
+
+/* Arrow Animation */
+@keyframes arrowMove {
+    from { transform: translateX(0); }
+    to { transform: translateX(8px); }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .workflow-steps {
+        flex-direction: column;
+    }
+
+    .arrow {
+        transform: rotate(90deg);
+        animation: none;
+    }
+}
